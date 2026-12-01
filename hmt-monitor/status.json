@@ -1,8 +1,8 @@
 {
-  "state": "reconnecting",
-  "url": "https://admin.localhost.run)",
+  "state": "connecting",
+  "url": "",
   "targetPort": "4318",
   "tunnelHost": "localhost.run",
-  "updatedAt": "2026-12-01T09:56:51Z",
-  "note": "ssh tunnel disconnected; reconnecting"
+  "updatedAt": "2026-12-01T09:56:56Z",
+  "note": "opening ssh tunnel"
 }
