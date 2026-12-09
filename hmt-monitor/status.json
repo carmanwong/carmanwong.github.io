@@ -3,6 +3,6 @@
   "url": "https://admin.localhost.run)",
   "targetPort": "4318",
   "tunnelHost": "localhost.run",
-  "updatedAt": "2026-12-09T14:06:34Z",
+  "updatedAt": "2026-12-09T14:07:34Z",
   "note": "tunnel connected"
 }
