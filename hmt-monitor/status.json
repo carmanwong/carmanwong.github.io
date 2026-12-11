@@ -1,8 +1,8 @@
 {
   "state": "online",
-  "url": "https://admin.localhost.run)",
+  "url": "https://4c0d43aa26ae7e.app.lhr.life",
   "targetPort": "4318",
   "tunnelHost": "localhost.run",
-  "updatedAt": "2026-12-11T04:25:25Z",
+  "updatedAt": "2026-12-11T04:25:27Z",
   "note": "tunnel connected"
 }
