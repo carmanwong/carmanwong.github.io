@@ -1,8 +1,8 @@
 {
-  "state": "reconnecting",
-  "url": "https://e040c7b899ac13.app.lhr.life",
+  "state": "connecting",
+  "url": "",
   "targetPort": "4318",
   "tunnelHost": "localhost.run",
-  "updatedAt": "2026-12-14T22:49:00Z",
-  "note": "ssh tunnel disconnected; reconnecting"
+  "updatedAt": "2026-12-14T22:49:05Z",
+  "note": "opening ssh tunnel"
 }
