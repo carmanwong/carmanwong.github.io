@@ -1,8 +1,8 @@
 {
   "state": "online",
-  "url": "https://admin.localhost.run",
+  "url": "https://admin.localhost.run)",
   "targetPort": "4318",
   "tunnelHost": "localhost.run",
-  "updatedAt": "2026-12-29T04:49:30Z",
+  "updatedAt": "2026-12-29T04:50:25Z",
   "note": "tunnel connected"
 }
