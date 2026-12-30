@@ -1,8 +1,8 @@
 {
-  "state": "connecting",
-  "url": "",
+  "state": "online",
+  "url": "https://8e8425da9e2e40.app.lhr.life",
   "targetPort": "4318",
   "tunnelHost": "localhost.run",
-  "updatedAt": "2026-12-30T15:48:23Z",
-  "note": "opening ssh tunnel"
+  "updatedAt": "2026-12-30T15:48:29Z",
+  "note": "tunnel connected"
 }
